@@ -140,7 +140,6 @@ function main(): number {
     post_count: Array.isArray(posts) ? posts.length : 0,
     account: uniqueHandles.length === 1 ? uniqueHandles[0] : null,
     problems,
-    checked_at: new Date().toISOString(),
   };
 
   const outDir = process.env.MAKEFUN_OUTPUT_DIR
